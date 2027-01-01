@@ -1,10 +1,11 @@
-# Identificador de Paleta de Colores
+# Color Palette Identifier
 
-Este proyecto utiliza Python, OpenCV y Scikit-Learn para identificar y mostrar los colores dominantes en una imagen.
+This project uses Python, OpenCV and Scikit-Learn to identify and show the dominant colors of an image.
 
-## Descripción
+## Description
 
-El identificador de paleta de colores extrae los colores principales de cualquier imagen usando el algoritmo KMeans, proporcionando una visualización sencilla de los colores dominantes.
+The color palette identifier extracts the main colors of any image with the KMeans algorithm, and provides a simple view of the dominant colors.
 
-Licencia
-Este proyecto está bajo la Licencia MIT.
+## License
+
+This project is under the MIT License.
